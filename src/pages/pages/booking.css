@@ -1,0 +1,136 @@
+.booking-page {
+    display: flex;
+    flex-direction: column
+}
+
+.booking-container {
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 52px 22px 70px;
+    flex: 1
+}
+
+.booking-heading {
+    text-align: center;
+    margin-bottom: 32px
+}
+
+.booking-heading>p:first-child {
+    color: #9a6743;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px
+}
+
+.booking-heading h1 {
+    font-size: 40px;
+    margin: 10px 0
+}
+
+.booking-heading p:last-child {
+    color: #665a53;
+    line-height: 1.6
+}
+
+.booking-form,
+.booking-login-notice {
+    background: white;
+    padding: 32px;
+    border: 1px solid #e8e0d9;
+    border-radius: 7px;
+    box-shadow: 0 10px 30px rgba(40, 30, 20, .06)
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px
+}
+
+.booking-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0
+}
+
+.booking-field label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px
+}
+
+.booking-field input,
+.booking-field select,
+.booking-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #d9d0c8;
+    border-radius: 4px;
+    background: white;
+    color: #33271f;
+    font: inherit
+}
+
+.booking-field input:focus,
+.booking-field select:focus,
+.booking-field textarea:focus {
+    outline: 2px solid #9a6743;
+    outline-offset: 1px
+}
+
+.booking-field input[readonly] {
+    background: #f8f5f2;
+    color: #665a53
+}
+
+.request-field {
+    margin-top: 22px
+}
+
+.booking-field textarea {
+    resize: vertical
+}
+
+.booking-submit {
+    width: 100%;
+    margin-top: 24px;
+    font-size: 15px
+}
+
+.booking-message {
+    color: #75492f;
+    line-height: 1.5
+}
+
+.booking-login-notice {
+    text-align: center;
+    line-height: 1.7
+}
+
+.booking-login-notice .booking-submit {
+    display: inline-block;
+    width: auto
+}
+
+@media(max-width:600px) {
+    .booking-container {
+        padding: 35px 14px 50px
+    }
+
+    .booking-heading h1 {
+        font-size: 32px
+    }
+
+    .booking-form,
+    .booking-login-notice {
+        padding: 22px 17px
+    }
+
+    .booking-grid {
+        grid-template-columns: 1fr
+    }
+}

@@ -1,0 +1,91 @@
+.login-page {
+    display: flex;
+    flex-direction: column
+}
+
+.login-layout {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 18px
+}
+
+.auth-card {
+    max-width: 440px
+}
+
+.auth-card .login-subtitle {
+    margin: 0 0 10px
+}
+
+.auth-card h1 {
+    margin: 0 0 10px
+}
+
+.auth-card .login-description {
+    margin: 0 0 25px
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.auth-card label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 4px
+}
+
+.auth-card input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #d9d0c8;
+    border-radius: 4px;
+    background: white;
+    color: #33271f;
+    font: inherit
+}
+
+.auth-card input:focus {
+    outline: 2px solid #9a6743;
+    outline-offset: 1px
+}
+
+.auth-card button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    border: 0;
+    border-radius: 4px;
+    background: #9a6743;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.auth-card button:hover {
+    background: #75492f
+}
+
+.auth-message {
+    margin-top: 16px
+}
+
+.auth-card .below-form {
+    margin: 18px 0 0;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6
+}
+
+.auth-card .back-link {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    text-decoration: none
+}

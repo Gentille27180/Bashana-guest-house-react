@@ -1,0 +1,229 @@
+.register-page,
+.login-page,
+.staff-login-page,
+.dashboard-page,
+.booking-page {
+    min-height: 100vh;
+    background: #f7f3ef;
+    color: #33271f;
+    font-family: Arial, sans-serif
+}
+
+.simple-header,
+.booking-header,
+.login-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 6%;
+    background: #fff;
+    border-bottom: 1px solid #e8e0d9
+}
+
+.brand,
+.booking-logo,
+.login-logo {
+    color: #33271f;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-decoration: none
+}
+
+.simple-header nav,
+.booking-header nav,
+.login-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px
+}
+
+.simple-header nav a,
+.booking-header nav a,
+.login-header nav a {
+    color: #33271f;
+    text-decoration: none;
+    font-size: 14px
+}
+
+.simple-header nav a:hover,
+.booking-header nav a:hover,
+.login-header nav a:hover {
+    color: #9a6743
+}
+
+.register-layout,
+.login-layout,
+.staff-login-layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 18px
+}
+
+.register-card,
+.auth-card,
+.staff-login-card {
+    width: 100%;
+    max-width: 470px;
+    box-sizing: border-box;
+    padding: 36px;
+    background: #fff;
+    border: 1px solid #e8e0d9;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(40, 30, 20, .07)
+}
+
+.register-card h1,
+.auth-card h1,
+.staff-login-card h1 {
+    margin: 0 0 10px;
+    text-align: center;
+    font-size: 32px
+}
+
+.eyebrow,
+.login-subtitle {
+    margin: 0 0 10px;
+    text-align: center;
+    color: #9a6743;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px
+}
+
+.muted,
+.login-description {
+    color: #665a53;
+    text-align: center;
+    line-height: 1.6;
+    margin: 0 0 26px
+}
+
+.register-card form,
+.auth-card form,
+.staff-login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px
+}
+
+.register-card label,
+.auth-card label,
+.staff-login-card label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 5px
+}
+
+.register-card input,
+.auth-card input,
+.staff-login-card input,
+.staff-login-card select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #d9d0c8;
+    border-radius: 4px;
+    background: white;
+    color: #33271f;
+    font: inherit
+}
+
+.register-card input:focus,
+.auth-card input:focus,
+.staff-login-card input:focus,
+.staff-login-card select:focus {
+    outline: 2px solid #9a6743;
+    outline-offset: 1px
+}
+
+.primary-button,
+.auth-card button,
+.staff-login-card button,
+.dashboard-button,
+.booking-submit {
+    border: 0;
+    border-radius: 4px;
+    background: #9a6743;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 14px 16px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center
+}
+
+.primary-button:hover,
+.auth-card button:hover,
+.staff-login-card button:hover,
+.dashboard-button:hover,
+.booking-submit:hover {
+    background: #75492f
+}
+
+.form-message,
+.auth-message,
+.staff-message {
+    padding: 11px 13px;
+    border-radius: 4px;
+    background: #f7eee7;
+    color: #75492f;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere
+}
+
+.below-form {
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 18px 0 0
+}
+
+.register-card a,
+.auth-card a,
+.staff-login-card a {
+    color: #9a6743;
+    font-weight: 700
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none
+}
+
+.simple-footer,
+.booking-footer,
+.login-footer {
+    background: #241b16;
+    color: #cfc5bf;
+    text-align: center;
+    padding: 23px;
+    font-size: 13px
+}
+
+@media(max-width:600px) {
+
+    .simple-header,
+    .booking-header,
+    .login-header {
+        flex-direction: column
+    }
+
+    .simple-header nav,
+    .booking-header nav,
+    .login-header nav {
+        justify-content: center
+    }
+
+    .register-card,
+    .auth-card,
+    .staff-login-card {
+        padding: 27px 21px
+    }
+}

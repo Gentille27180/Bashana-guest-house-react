@@ -1,0 +1,67 @@
+.staff-login-page {
+    display: flex;
+    flex-direction: column
+}
+
+.staff-login-layout {
+    flex: 1
+}
+
+.staff-login-card {
+    max-width: 470px
+}
+
+.staff-login-card .muted {
+    margin-bottom: 24px
+}
+
+.staff-login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.staff-login-card label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 4px
+}
+
+.staff-login-card input,
+.staff-login-card select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #d9d0c8;
+    border-radius: 4px;
+    background: white;
+    font: inherit
+}
+
+.staff-login-card button {
+    margin-top: 10px
+}
+
+.demo-credentials {
+    margin-top: 24px;
+    padding: 16px;
+    background: #f7f3ef;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.5
+}
+
+.demo-credentials h2 {
+    margin: 0 0 10px;
+    font-size: 17px
+}
+
+.demo-credentials p {
+    margin: 8px 0
+}
+
+.security-note {
+    font-size: 12px;
+    color: #756b64;
+    line-height: 1.6
+}
